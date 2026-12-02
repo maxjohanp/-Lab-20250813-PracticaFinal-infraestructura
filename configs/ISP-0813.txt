@@ -1,0 +1,99 @@
+Building configuration...
+
+Current configuration : 1096 bytes
+!
+! Last configuration change at 17:13:01 UTC Wed Dec 2 2026
+!
+version 15.2
+service timestamps debug datetime msec
+service timestamps log datetime msec
+!
+hostname ISP-0813
+!
+boot-start-marker
+boot-end-marker
+!
+!
+!
+no aaa new-model
+no ip icmp rate-limit unreachable
+!
+!
+!
+!
+!
+!
+no ip domain lookup
+ip cef
+no ipv6 cef
+!
+!
+multilink bundle-name authenticated
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip tcp synwait-time 5
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ description Internet simulada
+ ip address 8.8.8.8 255.255.255.255
+!
+interface FastEthernet0/0
+ description Enlace a SEDE-A-0813
+ ip address 200.8.13.1 255.255.255.252
+ duplex full
+ no keepalive
+ no mop enabled
+ no mop sysid
+!
+interface FastEthernet1/0
+ description Enlace a SEDE-B-0813
+ ip address 200.8.13.5 255.255.255.252
+ duplex full
+ no keepalive
+!
+ip forward-protocol nd
+!
+!
+no ip http server
+no ip http secure-server
+!
+no cdp run
+!
+!
+!
+control-plane
+!
+!
+line con 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+ stopbits 1
+line aux 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+ stopbits 1
+line vty 0 4
+ login
+!
+!
+end
