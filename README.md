@@ -1,6 +1,8 @@
 # Laboratorio M3 · GRE sobre IPsec con enrutamiento dinámico
 
-**Video de la demostración:** https://youtu.be/7Cc9ieBkSOg
+## Video demostrativo
+
+[![Video demostrativo del Laboratorio M3](https://img.youtube.com/vi/7Cc9ieBkSOg/hqdefault.jpg)](https://youtu.be/7Cc9ieBkSOg)
 
 **Documentación en PDF:** [docs/Documentacion_GRE-IPsec-OSPF_2025-0813.pdf](docs/Documentacion_GRE-IPsec-OSPF_2025-0813.pdf)
 
